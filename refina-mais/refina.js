@@ -1,6 +1,3 @@
-// Projeto Refina Mais Brasil (5N)
-// CSGTI-TECH
-
 document.addEventListener("DOMContentLoaded", function () {
 
     const perguntas = document.querySelectorAll(".pergunta");
