@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+header {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #071b35,
+        #116b87
+    );
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.logo img {
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.title h1 {
+    font-size: 38px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+nav {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: #102d4b;
+    border-radius: 10px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    list-style: none;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #60e0c4;
+}
+
+.theme-toggle {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background-color: #ffffff;
+    color: #102d4b;
+    cursor: pointer;
+    font-size: 22px;
+    box-shadow: 0 4px 12px #00000030;
+    z-index: 1000;
+}
+
+.theme-toggle:hover {
+    transform: scale(1.1);
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+body.dark-mode header {
+    background: linear-gradient(
+        135deg,
+        #050c17,
+        #172b40
+    );
+}
+
+body.dark-mode nav {
+    background-color: #091522;
+}
+
+body.dark-mode .theme-toggle {
+    background-color: #27384b;
+    color: white;
+}
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 40px 15px;
+    }
+
+    .logo img {
+        width: 140px;
+    }
+
+    .title h1 {
+        font-size: 28px;
+    }
+
+    .menu {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        padding: 15px;
+    }
+}
