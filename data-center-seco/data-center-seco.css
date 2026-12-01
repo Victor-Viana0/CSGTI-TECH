@@ -63,6 +63,7 @@ section {
     margin-bottom: 25px;
     border-radius: 12px;
     box-shadow: 0 4px 14px #00000010;
+    scroll-margin-top: 90px;
 }
 
 h2 {
@@ -124,6 +125,54 @@ li {
     padding: 15px;
     border-radius: 8px;
     margin-bottom: 12px;
+}
+
+.galeria-imagem {
+    width: 100%;
+    max-width: 900px;
+    margin: 30px auto 15px;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+}
+
+.galeria-imagem img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+}
+
+.galeria-imagem img:hover {
+    transform: scale(1.02);
+}
+
+.galeria-video {
+    width: 100%;
+    max-width: 900px;
+    margin: 30px auto 15px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #071b35;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+}
+
+.galeria-video video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    background: #000;
+}
+
+.legenda-midia {
+    max-width: 900px;
+    margin: 12px auto 25px;
+    text-align: center;
+    font-size: 14px;
+    color: #64748b;
+    line-height: 1.6;
 }
 
 .faq-item {
@@ -208,6 +257,18 @@ footer {
 
     section {
         padding: 20px;
+        scroll-margin-top: 120px;
+    }
+
+    .galeria-imagem,
+    .galeria-video {
+        margin: 20px auto;
+        border-radius: 10px;
+    }
+
+    .legenda-midia {
+        font-size: 13px;
+        padding: 0 8px;
     }
 
 }
