@@ -4,7 +4,6 @@
     const navigation = document.getElementById("main-navigation");
     const yearElement = document.getElementById("current-year");
 
-    // Aplica o tema salvo; se não houver preferência, inicia no tema claro.
     const savedTheme = localStorage.getItem("csgti-theme");
     const prefersDark = window.matchMedia &&
         window.matchMedia("(prefers-color-scheme: dark)").matches;
@@ -35,7 +34,6 @@
         localStorage.setItem("csgti-theme", nextTheme);
     });
 
-    // Menu recolhível para telas menores.
     menuToggle?.addEventListener("click", () => {
         const isOpen = navigation.classList.toggle("is-open");
         menuToggle.setAttribute("aria-expanded", String(isOpen));
@@ -45,7 +43,6 @@
         );
     });
 
-    // Fecha o menu após selecionar um link.
     navigation?.querySelectorAll("a").forEach((link) => {
         link.addEventListener("click", () => {
             navigation.classList.remove("is-open");
