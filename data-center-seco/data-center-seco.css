@@ -1,0 +1,213 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fa;
+    color: #243247;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(
+        135deg, #071b35, #116b87
+    );
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 17px;
+}
+
+nav {
+    background: #102d4b;
+    padding: 16px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #60e0c4;
+}
+
+main {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px #00000010;
+}
+
+h2 {
+    color: #116b87;
+    margin-bottom: 18px;
+}
+
+h3 {
+    color: #102d4b;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+ul, ol {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+.destaque {
+    background: #e6f7f4;
+    border-left: 5px solid #149b83;
+    padding: 18px;
+    border-radius: 6px;
+    margin-top: 20px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card {
+    background: #edf5fa;
+    padding: 22px;
+    border-radius: 10px;
+    border-top: 4px solid #116b87;
+}
+
+.card p {
+    margin-bottom: 0;
+}
+
+.etapas {
+    list-style: none;
+    padding: 0;
+}
+
+.etapas li {
+    background: #edf5fa;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.faq-item {
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+}
+
+.faq-pergunta {
+    background: #edf5fa;
+    color: #102d4b;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    width: 100%;
+    text-align: left;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.faq-pergunta:hover {
+    background: #d9edf5;
+}
+
+.faq-resposta {
+    display: none;
+    padding: 15px;
+}
+
+.faq-resposta.ativa {
+    display: block;
+}
+
+.interesse-produto {
+    text-align: center;
+    background: #edf5fa;
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 30px;
+    border-top: 4px solid #116b87;
+}
+
+.interesse-produto p {
+    text-align: center;
+    font-size: 17px;
+    color: #102d4b;
+}
+
+.link-contato {
+    display: inline-block;
+    background: #116b87;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.link-contato:hover {
+    background: #071b35;
+    color: #60e0c4;
+}
+
+footer {
+    background: #071b35;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        margin: 7px;
+        font-size: 14px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+}
