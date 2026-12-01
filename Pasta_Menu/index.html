@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071b35">
+    <meta name="description" content="CSGTI Tech - Inovação e soluções tecnológicas.">
+    <title>CSGTI Tech | Inovação e Tecnologia</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <button
+        id="theme-toggle"
+        class="theme-toggle"
+        type="button"
+        aria-label="Ativar tema escuro"
+        aria-pressed="false"
+        title="Alternar tema"
+    >🌙</button>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="CSGTI Tech - Página inicial">
+                <img src="logo.png" alt="Logo CSGTI Tech">
+                <span>CSGTI<span class="brand-accent">TECH</span></span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="main-navigation"
+            >
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="main-navigation" id="main-navigation" aria-label="Menu principal">
+                <ul class="menu">
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="sobrenos.html">Sobre nós</a></li>
+                    <li><a href="produto.html">Produtos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">CSGTI TECH LTDA.</p>
+                <h1>Inovação que transforma o futuro</h1>
+                <p class="hero-description">
+                    Tecnologia, pesquisa e desenvolvimento para criar soluções
+                    inteligentes e impulsionar novas possibilidades.
+                </p>
+                <a class="primary-link" href="produto.html">Conheça nossos produtos <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="hero-decoration" aria-hidden="true">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="orbit-core">CSGTI</div>
+            </div>
+        </section>
+
+        <section class="welcome section-container">
+            <p class="eyebrow">SEJA BEM-VINDO</p>
+            <h2>Tecnologia com propósito</h2>
+            <p>
+                Explore o universo CSGTI Tech e conheça nossas iniciativas,
+                nossos produtos e nosso compromisso com a inovação.
+            </p>
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <span class="feature-number">01</span>
+                    <h3>Pesquisa</h3>
+                    <p>Conhecimento e investigação como ponto de partida para novas ideias.</p>
+                </article>
+                <article class="feature-card">
+                    <span class="feature-number">02</span>
+                    <h3>Inovação</h3>
+                    <p>Desenvolvimento de soluções tecnológicas para desafios atuais.</p>
+                </article>
+                <article class="feature-card">
+                    <span class="feature-number">03</span>
+                    <h3>Tecnologia</h3>
+                    <p>Projetos que conectam criatividade, eficiência e evolução.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p><strong>CSGTI Tech Ltda.</strong></p>
+        <p>Inovação, pesquisa e desenvolvimento tecnológico.</p>
+        <p class="copyright">© <span id="current-year">2026</span> CSGTI Tech. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
